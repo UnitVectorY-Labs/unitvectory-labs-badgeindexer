@@ -17,13 +17,6 @@
       "target_url": "https://guide.unitvectorylabs.com/bestpractices/status/#work-in-progress",
       "host_image": "img.shields.io",
       "host_target": "guide.unitvectorylabs.com"
-    },
-    {
-      "alt_text": "codecov",
-      "image_url": "https://codecov.io/gh/UnitVectorY-Labs/LockServiceCentral/graph/badge.svg?token=43dxfrEyrp",
-      "target_url": "https://codecov.io/gh/UnitVectorY-Labs/LockServiceCentral",
-      "host_image": "codecov.io",
-      "host_target": "codecov.io"
     }
   ]
 }

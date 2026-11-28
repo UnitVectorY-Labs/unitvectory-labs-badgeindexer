@@ -24,13 +24,6 @@
       "target_url": "https://guide.unitvectorylabs.com/bestpractices/status/#active",
       "host_image": "img.shields.io",
       "host_target": "guide.unitvectorylabs.com"
-    },
-    {
-      "alt_text": "codecov",
-      "image_url": "https://codecov.io/gh/UnitVectorY-Labs/yamlequal/graph/badge.svg?token=JH6fDDrnah",
-      "target_url": "https://codecov.io/gh/UnitVectorY-Labs/yamlequal",
-      "host_image": "codecov.io",
-      "host_target": "codecov.io"
     }
   ]
 }

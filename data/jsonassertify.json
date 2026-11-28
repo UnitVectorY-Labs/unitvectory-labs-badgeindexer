@@ -21,9 +21,9 @@
     {
       "alt_text": "Active",
       "image_url": "https://img.shields.io/badge/Status-Active-green",
-      "target_url": "https://unitvectory-labs.github.io/uvy-labs-guide/bestpractices/status/#active",
+      "target_url": "https://guide.unitvectorylabs.com/bestpractices/status/#active",
       "host_image": "img.shields.io",
-      "host_target": "unitvectory-labs.github.io"
+      "host_target": "guide.unitvectorylabs.com"
     },
     {
       "alt_text": "Maven Central",
@@ -38,13 +38,6 @@
       "target_url": "https://javadoc.io/doc/com.unitvectory/jsonassertify",
       "host_image": "javadoc.io",
       "host_target": "javadoc.io"
-    },
-    {
-      "alt_text": "codecov",
-      "image_url": "https://codecov.io/gh/UnitVectorY-Labs/JSONassertify/graph/badge.svg?token=AkErQGHlR1",
-      "target_url": "https://codecov.io/gh/UnitVectorY-Labs/JSONassertify",
-      "host_image": "codecov.io",
-      "host_target": "codecov.io"
     }
   ]
 }

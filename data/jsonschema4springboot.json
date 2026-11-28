@@ -38,13 +38,6 @@
       "target_url": "https://javadoc.io/doc/com.unitvectory/jsonschema4springboot",
       "host_image": "javadoc.io",
       "host_target": "javadoc.io"
-    },
-    {
-      "alt_text": "codecov",
-      "image_url": "https://codecov.io/gh/UnitVectorY-Labs/jsonschema4springboot/graph/badge.svg?token=UJ2HAD30E7",
-      "target_url": "https://codecov.io/gh/UnitVectorY-Labs/jsonschema4springboot",
-      "host_image": "codecov.io",
-      "host_target": "codecov.io"
     }
   ]
 }

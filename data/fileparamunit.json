@@ -38,13 +38,6 @@
       "target_url": "https://javadoc.io/doc/com.unitvectory/fileparamunit",
       "host_image": "javadoc.io",
       "host_target": "javadoc.io"
-    },
-    {
-      "alt_text": "codecov",
-      "image_url": "https://codecov.io/gh/UnitVectorY-Labs/fileparamunit/graph/badge.svg?token=4V52PCKXPU",
-      "target_url": "https://codecov.io/gh/UnitVectorY-Labs/fileparamunit",
-      "host_image": "codecov.io",
-      "host_target": "codecov.io"
     }
   ]
 }
