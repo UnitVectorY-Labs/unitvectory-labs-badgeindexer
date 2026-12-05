@@ -1,0 +1,7 @@
+{
+  "repository": "docker-caddy-acmeproxy",
+  "repository_url": "https://github.com/UnitVectorY-Labs/docker-caddy-acmeproxy",
+  "default_branch": "main",
+  "readme_found": true,
+  "badges": null
+}
